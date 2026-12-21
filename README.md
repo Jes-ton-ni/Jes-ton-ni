@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Jestoni Vargas</h1>
-<h3 align="center">💻 Full Stack Developer | Web Developer</h3>
+<h3 align="center">💻 Full Stack Developer | IT Officer</h3>
 
 <p align="center">
   <a href="https://jes-ton-ni.github.io"><img src="https://img.shields.io/badge/Website-Visit%20my%20portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio website"></a>
@@ -15,10 +15,34 @@ I specialize in **React**, **Node.js**, **Laravel**, and **MySQL**, and I enjoy 
 
 ---
 
+### 💼 Work Experience
+
+**IT Officer — Seatech Legazpi** · *June 2026 – Present*
+- Manage all IT operations of the company.
+- Manage the Transas simulator used for maritime training.
+
+**Programmer / Developer — Bicol University** · *August 2025 – March 2026*
+- Developed and reviewed the BUCS Extension Document Management System (EDMS), adding new features and report generation.
+- Improved the testing process to make the system more accessible and easier to use.
+- Configured and monitored the hosting server, and deployed system updates online.
+- Ran regular backups, maintenance and monitoring to keep the system reliable.
+- Provided technical support to faculty, staff and students, and encoded extension documents into the system.
+
+---
+
 ### ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,php,mysql,html,css,js,tailwind,git" alt="Laravel, React, Node.js, PHP, MySQL, HTML, CSS, JavaScript, Tailwind CSS, Git">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
 ---
