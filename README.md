@@ -1,50 +1,43 @@
-<!-- Profile Header -->
-<h1 align="center">👋 Hi, I'm <span style="color:#16a34a;">Jestoni Vargas</span></h1>
-<h3 align="center">💻 Full Stack Developer | Web Developer 💻</h3>
+<h1 align="center">👋 Hi, I'm Jestoni Vargas</h1>
+<h3 align="center">💻 Full Stack Developer | Web Developer</h3>
 
 <p align="center">
-  <a href="mailto:jestonivargas@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-informational?style=flat&logo=gmail&logoColor=white&color=EA4335"></a>
+  <a href="https://YOUR-USERNAME.github.io"><img src="https://img.shields.io/badge/Website-Visit%20my%20portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio website"></a>
+  <a href="mailto:jestoniuno.vargas@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
 </p>
 
 ---
 
 ### 🧠 About Me
-I'm a passionate developer who loves building **useful and scalable web applications**.  
-I specialize in **React**, **Node.js**, **Laravel**, and **MySQL**, and enjoy creating modern solutions for real-world challenges.
+
+I'm a passionate developer who loves building **useful and scalable web applications**.
+I specialize in **React**, **Node.js**, **Laravel**, and **MySQL**, and I enjoy creating modern solutions for real-world challenges.
 
 ---
 
 ### ⚙️ Tech Stack
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,php,mysql,html,css,js,tailwind,git" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,nodejs,php,mysql,html,css,js,tailwind,git" alt="Laravel, React, Node.js, PHP, MySQL, HTML, CSS, JavaScript, Tailwind CSS, Git">
 </p>
 
 ---
 
-### 🚀 Featured Project — [Extension Document Management System (EDMS)](https://csedms.bicol-u.edu.ph/)
-A secure and efficient platform designed for the  
-**Bicol University College of Science Extension Office** to manage and track documents digitally.  
+### 🧩 Projects
 
-📂 Streamlined document workflows • 🔒 Role-based access • ⚙️ Real-time document tracking  
-
----
-
-### 🧩 Other Projects
-- **PowerPoint VBA Game Automation** – countdown & scoring system  
-- **RabaSorsogon** – a web-based travel platform for tourists  
-- **Leaflet Map Tools** – route visualization & location-based interactions  
+| Project | What it does |
+| --- | --- |
+| **PowerPoint VBA Game Automation** | Countdown and scoring system that runs a live game inside PowerPoint |
+| **RabaSorsogon** | Web-based travel platform for tourists visiting Sorsogon |
+| **Leaflet Map Tools** | Route visualization and location-based interactions on interactive maps |
 
 ---
 
 ### 📬 Let's Connect
-<p align="center">
-  <a href="mailto:jestoniuno.vargas@gmail.com"><img src="https://img.shields.io/badge/Gmail-jestoniuno.vargas%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
 
----
+<p align="center">
+  <a href="https://YOUR-USERNAME.github.io">🌐 Portfolio</a> &nbsp;•&nbsp;
+  <a href="mailto:jestoniuno.vargas@gmail.com">📧 jestoniuno.vargas@gmail.com</a>
+</p>
 
 <h4 align="center">⭐ "Code with purpose. Build with impact." ⭐</h4>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExajlueXUwcXE5bmM1eDZpYjF1ZzNwdDE5N3pkOWR3NGtjNng2Znk4dyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2IudUHdI075HL02Pkk/giphy.gif" width="300" alt="fun coding gif">
-</p>
