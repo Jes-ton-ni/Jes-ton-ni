@@ -30,6 +30,12 @@ I specialize in **React**, **Node.js**, **Laravel**, and **MySQL**, and I enjoy 
 
 ---
 
+### 🎓 Education
+
+**Bachelor of Science in Information Technology** — Bicol University · *2021 – 2025* · **Cum Laude**
+
+---
+
 ### ⚙️ Tech Stack
 
 <p align="center">
@@ -56,12 +62,5 @@ I specialize in **React**, **Node.js**, **Laravel**, and **MySQL**, and I enjoy 
 | **Leaflet Map Tools** | Route visualization and location-based interactions on interactive maps |
 
 ---
-
-### 📬 Let's Connect
-
-<p align="center">
-  <a href="https://www.jestoni.dev">🌐 Portfolio</a> &nbsp;•&nbsp;
-  <a href="mailto:jestoniuno.vargas@gmail.com">📧 jestoniuno.vargas@gmail.com</a>
-</p>
 
 <h4 align="center">⭐ "Code with purpose. Build with impact." ⭐</h4>
